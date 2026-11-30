@@ -541,7 +541,8 @@
         "uri": "WJV8bqurAK7+F3RgM8JvgvPQMU/ptYp2B9c/YBKjs+vby2jdBnhi5bv2Ar/dv3XzcQOLOsWVf8TjvYbohvFwMkt2ZoKUG5BA2V1U3PIkNka/ZQx0HgFoDTwtT8RYdHSAUqMk2dsptGHSDQqk8JpjRL+Uwe7CRNQ4a2pItZlgmSDISF9VeCro68PcuUhe/Wrh2ZfNdb8N31WzMmgI9QbcGC0j6aj00b5pQVVOrMMiVg5wUqGladknMX84L7RdEp1qqdmIblHF+JgoLnBlMwPVZrr2K/WThIqlmdOwBstc1FWUv1y7DqMw/yfc4vpAvRu3dfJEP5KFUgpH1d9LziNCYEr4KhPpSTMHksNgiROwnPnp1NK71n0CBhhlZ4Hien9hAoE7elMCwNdAqNPMhboTwFAqsq/ONV6vMYQzF6OB+MKb141u3Aez+FgPKeFzoc803/lswjAayJGz4TO+JlJDZR7DmmGNIxJt2HXntvpB8STcEFFnXdaOpfyVu6ljlwPKYImzqIdIiqaBY3FX93AR7Wwa7j7ItzqqD1VMi1PmZAAnXPIrHr/lgVUSQuL3cILiwOWVj1bcrPL5srqY5kBb/6MCxYVx9AbuRPjDb81idpYrkUsC6CgUd9V/FVBYm4eJd7vTSwndMHs9CKPwVPUSEZ6EMrmXO5ytOhS75qGNQXpkDs58OtOt2GnIMxg1f6sV735OQYT8f+slChHmIytrWJx8MJ3LD8sOE+ZCv80NZlHDliyK2k7ezEzE/GQSpN7WLCXO+8I8uOYlp3xXG5QOoy5xL5/8zql3tO0RwyZ1S1amoVPu5yI+kFSMOZPr5R7y8cEnNxyWavbSeICH0kglKQkNouVl4Iv10Pn5dzifGBVBV7CshhCceUoEDqCsqnliEAWKObzSOxnjhI5Vfsaj36g/rVHsSLOKIPyEfBomulOskh9FIAePothlX+glQW8wNO4tco/x19sN6LGBBO7m8tgafCvtp2r4kw0F5fke+fkFt1j2A7gqpy0vg+5AAseI",
         "drm_scheme": "clearkey",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
-        "origin": "https://portal.app.flow.com.ar",
+        "origin": "https://portal.app.flow.com.py",
+        "referer": "https://portal.app.flow.com.py/",
         "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXQkKlAwKrnAB5Ts6cfrUUOYAbTmW7f7f0b2JocXvrJSzX+UDoj7/3ybD/j2j4Eix8bJ3ZIhPJ5o918LxKi8rI5EBFjHJ9mwS5Ea7AnGJ/zVM="
       },
       {
@@ -550,7 +551,8 @@
         "uri": "WJV8bqurAK7+F3RgM8JvgvPQMU/ptYp2B9c/YBKjs+vby2jdBnhi5bv2Ar/dv3XzcQOLOsWVf8TjvYbohvFwMkt2ZoKUG5BA2V1U3PIkNka/ZQx0HgFoDTwtT8RYdHSAUqMk2dsptGHSDQqk8JpjRL+Uwe7CRNQ4a2pItZlgmSDISF9VeCro68PcuUhe/Wrh2ZfNdb8N31WzMmgI9QbcGC0j6aj00b5pQVVOrMMiVg5wUqGladknMX84L7RdEp1qqdmIblHF+JgoLnBlMwPVZrr2K/WThIqlmdOwBstc1FWUv1y7DqMw/yfc4vpAvRu3dfJEP5KFUgpH1d9LziNCYEr4KhPpSTMHksNgiROwnPnp1NK71n0CBhhlZ4Hien9hAoE7elMCwNdAqNPMhboTwFAqsq/ONV6vMYQzF6OB+MKb141u3Aez+FgPKeFzoc803/lswjAayJGz4TO+JlJDZR7DmmGNIxJt2HXntvpB8STcEFFnXdaOpfyVu6ljlwPKYImzqIdIiqaBY3FX93AR7Wwa7j7ItzqqD1VMi1PmZAAnXPIrHr/lgVUSQuL3cILiwOWVj1bcrPL5srqY5kBb/6MCxYVx9AbuRPjDb81idpYrkUsC6CgUd9V/FVBYm4eJd7vTSwndMHs9CKPwVPUSEZ6EMrmXO5ytOhS75qGNQXpkDs58OtOt2GnIMxg1f6sV735OQYT8f+slChHmIytrWJx8MJ3LD8sOE+ZCv80NZlHDliyK2k7ezEzE/GQSpN7WLCXO+8I8uOYlp3xXG5QOoy5xL5/8zql3tO0RwyZ1S1amoVPu5yI+kFSMOZPr5R7y8cEnNxyWavbSeICH0kglKQkNouVl4Iv10Pn5dzifGBVBV7CshhCceUoEDqCsqnliEAWKObzSOxnjhI5Vfsaj36Ba2LEpY2nE5wEELUziyqEI3opvK7YHRbMqILdtYRFqReTiriPhilQUcr8kDTIPpA==",
         "drm_scheme": "clearkey",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
-        "origin": "https://portal.app.flow.com.ar",
+        "origin": "https://portal.app.flow.com.py",
+        "referer": "https://portal.app.flow.com.py/",
         "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXGui2lI4Upva2siA7S2snrF9TVfJNWdUn9hML3svKDSAP786W8jhKljFHyAhoUUeBXjdhzSb4NA3BdcFbjQXDdAnAxGwG3Ej/+CQecFj34UY="
       },
       {
@@ -561,7 +563,7 @@
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
         "origin": "https://portal.app.flow.com.py",
         "referer": "https://portal.app.flow.com.py/",
-        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXf3rj8oqiHX+f7hJk8fQwRC00ZB7Z+AtACdzUqvLMFKA1dPOABfKswYgFkaIDpuCsaQ7fx9lIIE4yc2iYIIpx3iqIZGiHMN159x5BfR+3JjA="
+        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXXsRTxrXzC0GXf+oM11t0clgISAcjLGLgvOut5yzg+jdPEr0kPYr+SxJ33VT1wvMXvIweVX0DIXV6p/UHyJadICtJ1lGM7Ucori5BKdcfgZ8="
       },
       {
         "icono": "https://clarovideocdn2.clarovideo.net/CVPERU/PELICULAS/CANAL26/EXPORTACION_WEB/SS/CANAL26_t-290x163.png",
@@ -591,7 +593,7 @@
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
         "origin": "https://portal.app.flow.com.py",
         "referer": "https://portal.app.flow.com.py/",
-        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXiXnlFZQGQ5SreLIuiyeSYRgcjhhvC+cQWSkl51kK94QJE4/J8hE7dyBEvL+KSHiZmehsl6OyUoQNR3FTYwT66YrJgvo0lwZCusxATfmHZpI="
+        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXZosBJQ5hQ8zDpDjYDpAZuBbO7rUVsjW+O6B+mbAZPiESE6UPtvOoyHDGonb/xAjj9+9TfgVttj/NX1Mpy+oe2/JT3GU4G2+lf0ZbopkuueQ="
       },
       {
         "icono": "https://www.personal.com.py/img/hogar/tv/canales/cronica.png",
@@ -601,7 +603,7 @@
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
         "origin": "https://portal.app.flow.com.py",
         "referer": "https://portal.app.flow.com.py/",
-        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHX9H8oYh9EZCKOsShJiw7eSQsAAdouMpHjdqtMnZu1qe0rDiPSPC/NVXgXbAEvBGCi8pDzQgqWNPzCj9zkkkJ1ogntgyfVp0JNJ91EE2i8qqA="
+        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXKQIemS+qGUn1R8pug/zKMwA4XZ+9f9zHlQJvDfbYGTapddclHEroqCIs++BPEGiDOSPIjayMlc0sUr0EIdRx0XphOn7ROHnMNG+0AW1JQYo="
       },
       {
         "icono": "https://clarovideocdn2.clarovideo.net/CVPERU/PELICULAS/C5N/EXPORTACION_WEB/SS/C5N_t-290x163.png",
